@@ -13,7 +13,7 @@ The RFEM_Toolkit contains methods for Pushing and pulling various BHoM Objects t
 
 - [Structural Adapters](https://github.com/BHoM/documentation/wiki/Structural-Adapters).
 
-- [Comparison tables of the BHoM and Robot types](https://github.com/BHoM/Robot_Toolkit/wiki/BHoM-Robot-object-relations)
+- [Comparison tables of the BHoM and RFEM types](https://github.com/BHoM/RFEM_Toolkit/wiki/Comparinson-table-of-RFEM---BHoM-types)
 
 - [Known issues](https://github.com/BHoM/RFEM_Toolkit/wiki/Known-Issues)
 
