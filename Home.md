@@ -17,5 +17,5 @@ The RFEM_Toolkit contains methods for Pushing and pulling various BHoM Objects t
 
 - [Known issues](https://github.com/BHoM/Robot_Toolkit/wiki/Known-issues)
 
-- [Robot specific features](https://github.com/BHoM/Robot_Toolkit/wiki/Robot-specific-adapter-features)
+- [RFEM specific features](https://github.com/BHoM/RFEM_Toolkit/wiki/RFEM-specific-festures)
 
